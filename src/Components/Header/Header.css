@@ -1,0 +1,168 @@
+/* ========================================
+   HEADER STYLES
+   ======================================== */
+.sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: linear-gradient(135deg, #f0f9ff, #dff3ff);
+    color: var(--dark-blue);
+    padding: 1rem 0;
+    box-shadow: 0 4px 20px rgba(45, 57, 139, 0.15);
+    transition: all 0.3s ease;
+}
+
+.header-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   LOGO SECTION
+   ======================================== */
+.logo-section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.logo-section img {
+    max-width: 250px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* ========================================
+   HAMBURGER SECTION
+   ======================================== */
+.menu-icon-section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #0c0c0c;
+    cursor: pointer;
+    padding: 0;
+}
+
+.menu-toggle i {
+    font-size: 1.6rem;
+    line-height: 1;
+}
+
+/* ========================================
+   CONTACT SECTION (DESKTOP & MOBILE)
+   ======================================== */
+.contact-section {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 2rem;
+}
+
+.contact-items {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem; /* consistent spacing */
+    flex-wrap: nowrap; /* prevent wrapping on desktop */
+    justify-content: flex-end;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--black);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    white-space: nowrap; /* prevent text wrap */
+}
+
+.contact-item i {
+    font-size: 1.3rem;
+}
+
+.contact-item:hover {
+    color: var(--orange);
+    background-color: rgba(240, 129, 36, 0.1);
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   MOBILE RESPONSIVE STYLES
+   ======================================== */
+@media (max-width: 768px) {
+
+    /* Resize logo */
+    .logo-section img {
+        max-width: 150px;
+    }
+
+    /* Contact section full width on mobile */
+    .contact-section {
+        width: 100%;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    /* Mobile dropdown menu */
+    .mobile-menu {
+        max-height: 0;
+        opacity: 0;
+        transform: translateY(-12px);
+        transition: all 0.35s ease;
+        pointer-events: none;
+    }
+
+    .mobile-menu.open {
+        max-height: 320px;
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+    }
+
+    /* Stack contact items vertically */
+    .contact-items {
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem 0;
+        gap: 1rem;
+    }
+
+    .contact-item {
+        font-size: 1rem;
+        padding: 0.5rem 1.2rem;
+        justify-content: center;
+    }
+
+    .contact-text {
+        display: inline;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+@media print {
+    .sticky-header,
+    .floating-cta {
+        display: none;
+    }
+
+    body {
+        background: var(--white);
+    }
+}
