@@ -43,7 +43,7 @@ const Footer = () => {
                         </Col>
                     </Row>
                     <div className="footer-bottom ">
-                        <p className='text-warning'>&copy; 2026 NGI Entrance. All rights reserved.</p>
+                        <p className='text-warning'>&copy; 2027 NGI Entrance. All rights reserved.</p>
                     </div>
                 </Container>
             </footer>

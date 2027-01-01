@@ -94,7 +94,7 @@ function LandingPage() {
                         {/* left side text and buttons */}
                         <div className="hero-text">
                             <h2 className="hero-title fw-bold  text-light">
-                                NGI-CET 2026: Your Gateway to Professional Excellence
+                                NGI-CET 2027: Your Gateway to Professional Excellence
                             </h2>
                             <p className="hero-description text-light">
                                 Join the legacy of the <strong> Nehru Group of Institutions (NGI).</strong> We cultivate the next generation of pioneers in <strong> Engineering, Architecture, Pharmacy, Nursing, and Law.</strong> Take the first step toward a world-class education and global career opportunities.
@@ -106,7 +106,7 @@ function LandingPage() {
                         <div className="hero-widget">
                             <Card className="hero-widget-card mx-auto">
                                 <Card.Body>
-                                    <h5 className="text-center mb-3 fw-bold text-success">Admission Open for 2026</h5>
+                                    <h5 className="text-center mb-3 fw-bold text-success">Admission Open for 2027</h5>
                                     <div
                                         className="npf_wgts"
                                         data-height="400px"
@@ -185,7 +185,7 @@ function LandingPage() {
                         <div className="scholarship-text">
                             <h2>Scholarship for Meritorious Students</h2>
                             <p>
-                                Unlock exclusive academic benefits through NGI-CET 2026.
+                                Unlock exclusive academic benefits through NGI-CET 2027.
                                 Showcase your knowledge and earn scholarships based on
                                 performance and merit.
                             </p>
@@ -209,7 +209,7 @@ function LandingPage() {
                 <Container>
                     <section id='exam-pattern' className="exam-pattern-section">
                         <h2 className='mb-3 text-center text-warning'>
-                            NGI-CET 2026 Exam Pattern
+                            NGI-CET 2027 Exam Pattern
                         </h2>
                         <hr />
 
